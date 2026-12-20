@@ -109,8 +109,8 @@ read its diff and handoff, then give only the unfinished part to another worker 
 and log the change of owner.
 
 Keep the user's task list current if your client shows one. If your client has a scheduler, set a
-check-in every ten minutes so a quiet worker never stalls the run: delete it when the run ends or stops on a
-blocker. After two quiet check-ins, ask the worker for its status. If the next check-in still shows no
+check-in every ten minutes so a quiet worker never stalls the run: delete it when the run finishes or stops,
+and keep it while any worker still runs. After two quiet check-ins, ask the worker for its status. If the next check-in still shows no
   reply and no progress, read its diff, stop that worker, and only then reassign what is unfinished.
 
 ## 7. Economy: do not overengineer, spend tokens on purpose
